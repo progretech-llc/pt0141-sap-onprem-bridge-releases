@@ -1,0 +1,27 @@
+The ProgreTech Free Release License covers original ProgreTech material supplied under this license. Prior and third-party licenses in the package continue to apply.
+
+ProgreTech Free Release License
+
+Copyright (c) ProgreTech LLC. All rights reserved.
+
+ProgreTech LLC grants you a nonexclusive, royalty-free license to download,
+install, and use its original material in this release for noncommercial
+purposes. This grant applies only to material expressly identified as
+covered by this license. Retain the copyright notice, this license, and
+the attribution to ProgreTech LLC in every authorized copy. Credit
+ProgreTech LLC when publicly displaying output or material that includes
+copyrightable parts of the covered release.
+
+Commercial use requires prior written approval from ProgreTech LLC.
+Redistribution, sublicensing, republishing, and sharing copies of the
+covered release or modified versions are prohibited without prior written
+permission. You may share a link to the official release page. This license
+grants no rights in names, logos, or trademarks.
+
+Third-party material is governed by the separate notices and terms supplied
+with it. This license does not restrict rights granted under prior licenses
+or applicable law.
+
+THE COVERED MATERIAL IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND.
+TO THE EXTENT PERMITTED BY LAW, PROGRETECH LLC IS NOT LIABLE FOR DAMAGES
+RESULTING FROM ITS USE.
